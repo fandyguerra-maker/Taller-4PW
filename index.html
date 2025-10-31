@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Solucion taller 4">
+    <meta name="author" content="Fandy Guerra Jaraba">
+    <title>Menú</title>
+    <script src="js/index.js"></script>
+</head>
+
+<body style="background-color: #f7f8fa">
+    <script>
+        crearLineaTexto("h1", "Guía Definitiva: HTML")
+        crearLineaTexto("p", "Seleccione un ejercicio para practicar las etiquetas solicitadas en clase.")
+    </script>
+    <div id="div" style="background-color: white; border-radius: 10px; padding-top: 20px; padding-bottom: 20px;">
+        <script>
+            let div = document.getElementById("div");
+            crearLineaTexto("h2", "Ejercicios", div);
+
+            let lista = document.createElement("ul");
+
+            let divEjercicios = document.querySelector("div");
+
+            crearEnlace("Ejercicio #1", "html/ejercicio1.html", divEjercicios);
+            crearLineaTexto("p", "H1-H6, varios &lt;p&gt;, <strong>&lt;strong&gt;</strong>, <dfn>&lt;em&gt;</dfn>. Tema: HTML como lenguaje de marcado (no programación).", divEjercicios)
+
+            crearEnlace("Ejercicio #3", "html/ejercicio3.html", divEjercicios);
+            crearLineaTexto("p", "Adivina el numero, juego interactivo", divEjercicios)
+
+            crearEnlace("Ejercicio #4", "html/ejercicio4.html", divEjercicios);
+            crearLineaTexto("p", "Agregar y consultar datos de estudiantes", divEjercicios)
+        </script>
+    </div>
+
+</body>
+
+</html>
